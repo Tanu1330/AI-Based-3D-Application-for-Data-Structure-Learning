@@ -1,0 +1,4 @@
+backend/.env
+ai-ds-learning-app/node_modules/
+backend/__pycache__/
+*.pyc
